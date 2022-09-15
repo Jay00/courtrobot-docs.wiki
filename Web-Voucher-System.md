@@ -14,7 +14,8 @@
 
 
 
-## CAUTION:
+***
+## Warning:
 * Do not use the upload button on the bottom of the manual voucher entry timesheet page. The upload system used by that button does not properly handle files. It is not the actual upload system, but a shallow utility for staging entries. If you use it, it will cause problems.
 
 
