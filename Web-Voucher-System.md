@@ -1,13 +1,17 @@
 # Instructions for Uploading to DC Superior Court's Web Voucher System
 1. Go to the Court's [Web Voucher System](https://www.dccourts.gov/wvs/) (WVS). 
-1. Login, and click on the 'UploadBilling' tab located in the top section of the main WVS page, (next to the Help tab). 
+1. Login, and click on the 'UploadBilling' tab located in the top section of the main WVS page, (next to the Help tab).
 1. Upload the .txt file you downloaded. 
 1. Click the insert icon. You are done!
+
+
+
+
 
 ## CAUTION:
 *Do not use the upload button on the bottom of the manual voucher entry timesheet page. The upload system used by that button does not properly handle files. It is not the actual upload system, but a shallow utility for staging entries. If you use it, it will cause problems.
 
-![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)
+
 
 
 *Waiting Time Comments: The Court's implementation of the waiting time comments requirement is inconsistent, at best. Uploading your time via the "UploadBilling" tab bypasses checks for waiting time comments. As a result, if you use this system, you can skip wait time comments all together, if you want.
