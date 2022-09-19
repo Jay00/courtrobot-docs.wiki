@@ -24,6 +24,11 @@
 # Waiting Time Comments
 The Court's implementation of the waiting time comments requirement is inconsistent, at best. Uploading your time via the "UploadBilling" tab bypasses checks for waiting time comments. As a result, if you use this system, you can skip wait time comments all together, if you want.
 
+# Pre-existing Time Entries
+When uploading time entries, the WVS will erase pre-existing time if you upload a new time entry occurring on the same date.  For example, if you have a pre-existing time entry for January 1, 2022, and upload a voucher.txt file with a January 1, 2022 time entry, the incoming entry will replace the pre-existing entry.
+
+Pre-existing time entries that do not occur on the same date as an incoming time entry should remain unaltered.
+
 # Dealing with Possible Errors
 
 ## Date Errors
