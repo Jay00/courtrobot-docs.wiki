@@ -21,6 +21,6 @@ Review and prepare for [HEARING TYPE]; wait for case to be called; attend [HEARI
 
 The automatically generated entries are intended to be a placeholder so that you do not miss billing time for a court appearance. You should always adjust your time and billing note to match the actual circumstances of your hearing. 
 
-The system currently enters 1 hour as the total time for each hearing. You should adjust your time to reflect your actual circumstances.
+The system currently enters 1 hour as the total time for each hearing. You should adjust the time to reflect your actual circumstances.
 
 **_This information applies only to DC Superior Court users_**
