@@ -11,11 +11,11 @@ The system works like this:
 
 _Private Note:_
 
-Review and prepare for [HEARING TYPE]; attend [HEARING TYPE] before Judge [JUDGE NAME] in courtroom [COURTROOM NUMBER] on behalf of [CLIENT FIRST, Initial, LAST NAME];
+Review and prepare for [HEARING TYPE]; attend [HEARING TYPE] before Judge [JUDGE NAME] in courtroom [COURTROOM NUMBER] on behalf of [CLIENT FIRST INITIAL, LAST NAME];
 
 _Voucher Entry:_
 
-Review and prepare for [HEARING TYPE]; wait for case to be called; attend [HEARING TYPE] before Judge [JUDGE NAME] on behalf of [CLIENT FIRST, Initial, LAST NAME]; draft and revise memo to file;
+Review and prepare for [HEARING TYPE]; wait for case to be called; attend [HEARING TYPE] before Judge [JUDGE NAME] on behalf of [CLIENT FIRST INITIAL, LAST NAME]; draft and revise memo to file;
 
 **CAUTION**
 
