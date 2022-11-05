@@ -7,13 +7,15 @@ The system works like this:
 1. Check for Case Number: If you are listed as counsel of record, the system will check to see if you have created a matter in CourtRobot with a matching case number. **Important:** The case number in CourtRobot must exactly match the case number on the docket. If the numbers do not match, no time entry will be created.
 1. If the system finds a match, it will create a time entry for the scheduled hearing on the scheduled date.
 
-Format:
+**Format:**
 
-Private Note:
+_Private Note:_
+
 Review and prepare for [HEARING TYPE]; attend [HEARING TYPE] before Judge [JUDGE NAME] in courtroom [COURTROOM NUMBER] on behalf of [CLIENT FIRST, Initial, LAST NAME];
 
-Voucher Entry:
-Review and prepare for [HEARING TYPE]; wait for case to be called; attend Status Hearing before Judge [JUDGE NAME] on behalf of [CLIENT FIRST, Initial, LAST NAME]; draft and revise memo to file;
+_Voucher Entry:_
+
+Review and prepare for [HEARING TYPE]; wait for case to be called; attend [HEARING TYPE] before Judge [JUDGE NAME] on behalf of [CLIENT FIRST, Initial, LAST NAME]; draft and revise memo to file;
 
 **CAUTION**
 
