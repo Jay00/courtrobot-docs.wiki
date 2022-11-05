@@ -1,0 +1,1 @@
+The system can automatically create time entries based on CaseFileXpress filing notifications.
