@@ -22,7 +22,7 @@ Now that you have created a Matter, you can add time entries to the Running Log 
 The system tries to be user-friendly by allowing users to opt-in to features and behaviors without forcing the user to do so. This generally means that when creating new Clients and Matters you can generally enter as little or as much information as you want. However, by adding more information, you will opt-in to helpful features and benefits.
 
 ### Examples of Opt-In Features:
-1. YRA Alerts: If you would like to receive alerts and information given a client's Youth Rehabilitation Act eligibility, you will need to enter the client's DOB information.
+1. YRA Alerts: If you would like to receive alerts and information about a client's Youth Rehabilitation Act eligibility, you will need to enter the client's DOB information.
 1. Document Generation: The system has the ability to create common documents for you. So for example, the system can generate Praecipes. If you have set the Case Number correctly, it will appear on the Praecipe correctly. If you added the charges to the case, the Praecipe will include the correct charges. If you generate a jail entry form, and you have set your client's DCDC number, it will appear on the form. You should never have to re-enter information that already exists somewhere in the system!
 1. Automatic Voucher Creation: When you set the correct appointment date on a new Matter, if the matter is a CJA Matter, the system will automatically create a new voucher with the correct appointment date for you.
 1. Automatic Time Entries for Hearings: By setting the correct Case Number, Jurisdiction (DC Superior), and Matter Type (Criminal), you will opt into automatic Time Entries for DC Superior Court hearings.
