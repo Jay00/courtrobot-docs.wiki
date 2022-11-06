@@ -10,5 +10,5 @@ TO DO
 ### Day's Sum
 TO DO
 
-### Multiple Same Day Entries: Aggregation Behaviour
+### Multiple Entries on the Same Day: Aggregation Behaviour
 Multiple entries on the same day are permitted in the CourtRobot system. The entries will be aggregated for you when uploading to the court's Web Voucher System.
