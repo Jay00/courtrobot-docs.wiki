@@ -2,10 +2,10 @@
 
 The Mybot.Courtrobot.com is a case management app designed for attorneys. The system is designed to assist individual attorneys in managing their cases.
 
-# Sign Up
+## Sign Up
 To sign up for the CourtRobot system, go to the sign up page: [Sign Up Page](https://www.courtrobot.com/signup)
 
-# Logging In
+## Logging In
 To log into your account, go to the app: [MyBot.CourtRobot](https://mybot.courtrobot.com/)
 
 # Getting Started
