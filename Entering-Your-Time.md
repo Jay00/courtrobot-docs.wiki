@@ -16,7 +16,13 @@ Users have the option of entering a private note and a separate billing note. Th
 The COPY NOTES button will simply copy your private note entry into the voucher entry field.
 
 ### Autobill Descriptions
-TO DO
+Autobilling Descriptions are similar to a billing snippet, in that they will automatically add and format the text of the voucher entry field. However, autobilling descriptions are generally longer text entries and will automatically apportion the total time of the time entry into the individual billing time categories. For example, if you have a status hearing which took a total time of 0.8 hours, selecting an autobill description will enter a standard description for a status hearing and apportion the total 0.8 hours to individual time categories. Thus, for a status hearing, 10% would go to in-court time, 10% to waiting time, 50% to communication with the prosecutor or client, 20% to reviewing the file (investigation), and the remaining percentage to other.
+
+### Billing Snippets
+Billing snippets are small, frequently used billing descriptions. Clicking on a snippet will append the billing snippet text to the end of whatever is currently in the Voucher Entry field.
+
+![image](https://user-images.githubusercontent.com/8951900/200195448-82f23c28-83ca-414a-bccf-70fc748d5b15.png)
+
 
 ### Day's Sum
 TO DO
