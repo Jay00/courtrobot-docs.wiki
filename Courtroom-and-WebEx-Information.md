@@ -1,10 +1,10 @@
 Each courtroom has its own page. 
 
 # WebEx
-At the top of each page is a WebEx link. Clicking this link will log you into the courtroom.
+At the top of each courtroom's web page is a WebEx link. Clicking this link will log you into the courtroom.
 
 # Schedule
-Each courtroom's schedule for the day will be displayed on the courtroom's page.
+Each courtroom's web page includes a schedule for the day and will display all activities scheduled that day.
 
 # DC Superior Courtrooms
 TO DO
