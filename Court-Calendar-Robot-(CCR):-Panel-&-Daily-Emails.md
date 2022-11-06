@@ -1,4 +1,4 @@
-# Get Daily Calendar Emails
+# Daily Calendar Emails
 (TO DO)
 
 # The CCR Panel
