@@ -1,4 +1,4 @@
-# Instructions for Uploading to DC Superior Court's Web Voucher System
+Instructions for Uploading to DC Superior Court's Web Voucher System
 ### 1. Go to the Court's [Web Voucher System](https://www.dccourts.gov/wvs/) (WVS). 
 ### 2. Login, and click on the 'UploadBilling' tab located in the top section of the main WVS page, (next to the Help tab).
 ![Inkeduploadbilling](https://user-images.githubusercontent.com/8951900/190485725-dea73c93-a847-483b-8679-f2d70679b221.jpg)
