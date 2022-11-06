@@ -3,7 +3,7 @@
 The Mybot.Courtrobot.com is a case management app designed for attorneys. The system is designed to assist individual attorneys in managing their cases.
 
 # Overview
-It may help to understand the system schema. The primary objects are "Clients". Each Client can have multiple matters. Matters are individual cases. A Matter must always belong to a Client. A Matter can only belong to one Client, but one Client may have multiple Matters. 
+It may help to understand the system schema. The primary objects are "Clients". Each Client can have multiple Matters. Matters are individual cases. A Matter must always belong to a Client. A Matter can only belong to one Client, but one Client may have multiple Matters. 
 
 Most other objects like, Calendar Events, Task Items, and Time Entries will belong to a single Matter.
 
