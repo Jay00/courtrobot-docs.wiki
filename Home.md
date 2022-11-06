@@ -2,12 +2,18 @@
 
 The Mybot.Courtrobot.com is a case management app designed for attorneys. The system is designed to assist individual attorneys in managing their cases.
 
-# Overview
-It may help to understand the system schema. The primary objects are "Clients". Each Client can have multiple Matters. Matters are individual cases. A Matter must always belong to a Client. A Matter can only belong to one Client, but one Client may have multiple Matters. 
+# Sign Up
+To sign up for the CourtRobot system, go to the sign up page: [Sign Up Page](https://www.courtrobot.com/signup)
 
-Most other objects like, Calendar Events, Task Items, and Time Entries will belong to a single Matter.
+# Logging In
+To log into your account, go to the app: [MyBot.CourtRobot](https://mybot.courtrobot.com/)
 
 # Getting Started
+### Overview
+It may help to understand the system schema. The primary objects are **Clients**. Each **Client** can have multiple **Matters**. **Matters** are individual cases. A **Matter** must always belong to a **Client**. A **Matter** can only belong to one **Client**, but one **Client** may have multiple **Matters**. 
+
+Most other objects like, Calendar Events, Task Items, and Time Entries will belong to a single Matter.
+### First Steps
 ### 1. Create Your First Client
 To get started using the system, first create a new Client.
 
@@ -30,4 +36,4 @@ If you generate a jail entry form, and you have set your client's DCDC number, i
 1. Automatic Time Entries for Document Filings:
 1. Prior Convictions: If you enter your client's criminal history information, the system will provide information about the convictions, such as whether the convictions are impeachable in Superior Court or in Federal Court, whether the convictions have lapsed, and whether they have been revived. (Full criminal history score calculation is being worked on).
 1. Charge Details: By setting the correct dates in the Charging details, you will get accurate calculations concerning a client's YRA eligibility, and you will see additional relative date information. (Useful for tracking 100-day clocks and 9-month indictment deadlines)
-1. Criminal History Guideline Range: To see your client's sentencing guideline range, enter the information from the charging document in the Charges section of the Matter
+1. Sentencing Guideline Range: To see your client's sentencing guideline range, enter the information from the charging document in the Charges section of the Matter.
