@@ -15,3 +15,6 @@ To show another attorney's calendar:
 
 # Browse the Full DC Superior Court Calendar
 You can browse the full DC Superior Court calendar here: [DC Superior Court Daily Calendar](https://mybot.courtrobot.com/ccr/today). Ever want to filter all hearings to see which courtroom has a trial going, you can do that here.
+
+# Search Historical Data
+Ever want to search hearings by charge type or judge? Ever want to find docket filings from cases that went to trial where the defendant was charged with AWIK w/ Armed with a Knife before Judge Edelman? Now full regex searches of historical data, you can!
