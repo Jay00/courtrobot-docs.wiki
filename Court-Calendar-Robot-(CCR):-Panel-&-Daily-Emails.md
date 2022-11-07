@@ -18,3 +18,18 @@ You can browse the full DC Superior Court calendar here: [DC Superior Court Dail
 
 # Search Historical Data
 Ever want to search hearings by charge type or judge? Ever want to find docket filings from cases that went to trial where the defendant was charged with AWIK w/ Armed with a Knife and see only the ones before Judge Edelman? Now with full regex searches of historical data, you can!
+
+# DC Superior Courtrooms Pages
+Each courtroom has its own page. You can access the courtroom page by clicking on the courtroom link in the CCR panel.
+
+### WebEx
+At the top of each courtroom's web page is a WebEx link. Clicking this link will log you into the courtroom.
+
+### Schedule
+Each courtroom's web page includes a list of all activities scheduled that day.
+
+### Examples Rooms
+[Courtroom 112](https://mybot.courtrobot.com/ccr/courtroom/112)  
+[Courtroom 201](https://mybot.courtrobot.com/ccr/courtroom/201)  
+[Courtroom 210](https://mybot.courtrobot.com/ccr/courtroom/210)  
+> **NOTE:** The links above are linking to live data. If there is no data for today, then you will not see everything described.
