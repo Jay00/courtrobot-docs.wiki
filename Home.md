@@ -44,3 +44,10 @@ If you generate a jail entry form, and you have set your client's DCDC number, i
 1. Prior Convictions: If you enter your client's criminal history information, the system will provide information about the convictions, such as whether the convictions are impeachable in Superior Court or in Federal Court, whether the convictions have lapsed, and whether they have been revived. (Full criminal history score calculation is being worked on).
 1. Charge Details: By setting the correct dates in the Charging details, you will get accurate calculations concerning a client's YRA eligibility, and you will see additional relative date information. (Useful for tracking 100-day clocks and 9-month indictment deadlines)
 1. Sentencing Guideline Range: To see your client's sentencing guideline range, enter the information from the charging document in the Charges section of the Matter.
+
+# Errors, Bugs, and Enhancements
+If you run into a problem or error, please creat a new issue in this repository and label it “bug.”
+
+If you want to request a small enhancement or minor change in behavior, please open a new issue and label it an “enhancement.”
+
+If you wish to request a whole new feature, system, or integration, please open a new issue and label it a “feature request.”
