@@ -1,5 +1,16 @@
+This page is for the Court Calendar Robot (CCR) which automatically pulls data from the DC Superior Court to provide scheduling information to attorneys practicing in the courthouse.
+
 # Daily Calendar Emails
-(TO DO)
+To receive the daily calendar emails, you must have your own CourtRobot account. Once you have your own account, you can set up daily email alerts which will provide your DC Superior Court schedule for the following day.
+
+To set up your daily email alert:
+1. Log in to your MyBot.Courtrobot account
+1. Go to the [CCR Settings Page](https://mybot.courtrobot.com/settings/ccr)
+1. In the first panel, enter your information as directed into the "ATTORNEY" input.
+1. Turn on "Display on Dashboard"
+1. Turn on "Send Emails"
+1. Enter the email address you want the emails to be sent to
+
 
 # The CCR Panel
 The CCR Panel includes all the information for the day's hearings. Next to each hearing for the day is a WebEx button. Clicking this button will automatically log you into the Courtroom for that hearing. You can also click on the courtroom number or judge to see the schedule for that particular courtroom or judge.
