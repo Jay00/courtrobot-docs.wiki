@@ -1,4 +1,4 @@
-The upload system allows you to add time entries from another case management system (or spreadsheet) using a .CSV file.
+The upload system allows you to transfer time entries from another case management system (or spreadsheet) using a .CSV file.
 
 
 
