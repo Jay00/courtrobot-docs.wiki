@@ -27,6 +27,21 @@ Once you have finished billing a case and are ready to submit your voucher, the 
 1. Follow the instructions for uploading this .txt file.
 
 
+### NOTE: Multiple Entries on the Same Day (Aggregation Behaviour)
+Multiple entries on the same day are permitted in the CourtRobot system. The entries will be aggregated for you when uploading to the court's Web Voucher System. The court's Web Voucher System only permits one billing entry per day. The CourtRobot system will concatenate your time entries with a semicolon and add the hours together to turn multiple entries into a single time entry.
+
+For example:
+
+`January 1, 2022 'Phone call' 0.1 Communication`
+
+And
+
+`January 1, 2022 'Review discovery' 0.5 Investigation`
+
+Becomes:
+
+`January 1, 2022 'Phone call; Review discovery' 0.1 Communication 0.5 Investigation`
+
 
 
 
