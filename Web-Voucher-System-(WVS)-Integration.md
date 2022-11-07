@@ -40,3 +40,73 @@ TO DO
 
 ### Day's Sum
 TO DO
+
+# Download the .TXT File
+Once you have finished billing a case and are ready to submit your voucher, the system will generate a .txt file compatible with the DC Superior Court's Web Voucher system. This will allow you to use the court's upload system, to upload the .txt file containing your billing entries.
+
+1. When you are ready to submit your voucher to the DC Superior Court, scroll to the bottom of the Voucher Review Page.
+
+1. At the bottom of the page, click the "Download Voucher Text File" button.
+
+1. If you have any errors the system will tell you what errors you need to fix.
+
+1. Once all errors have been fixed, clicking the "Download Voucher Text File" button will show you the following:
+> ![image](https://user-images.githubusercontent.com/8951900/200172371-cac68b9c-05ef-4945-8c20-84b85de2f911.png)
+
+8. Set your options
+* **Voucher Number**: This is the voucher number given by DC Superior Court. It must exactly match the Court's number.
+* **Set Voucher End Date**: This sets the end date range of the voucher.
+* **Mark this Voucher as Submitted**: This will change the status of the voucher from Active to Submitted. You should do this unless you have a good reason not to.
+* **Create a supplemental voucher (this is not my final payment)**: This option allows you to automatically create a new voucher for the same matter. The new voucher will have a start date, starting the day after the End Date of the voucher you are currently downloading the .txt file for. Use this option when you are submitting an interim voucher or when you otherwise know that you will immediately need another voucher for this case. (If you don't click this now, don't worry. You can always manually create a new voucher on a DC Superior Court matter.)
+
+9. Click "Mark Submitted & Download Text File"
+
+### NOTE: Multiple Entries on the Same Day (Aggregation Behaviour)
+Multiple entries on the same day are permitted in the CourtRobot system. The entries will be aggregated for you when uploading to the court's Web Voucher System. The court's Web Voucher System only permits one billing entry per day. The CourtRobot system will concatenate your time entries with a semicolon and add the hours together to turn multiple entries into a single time entry.
+
+For example:
+
+`January 1, 2022 'Phone call' 0.1 Communication`
+
+And
+
+`January 1, 2022 'Review discovery' 0.5 Investigation`
+
+Becomes:
+
+`January 1, 2022 'Phone call; Review discovery' 0.1 Communication 0.5 Investigation`
+
+# Upload .TXT File to DC Superior Court WVS
+After downloading the .txt file, you can upload it to the DC Superior Court's Web Voucher System.
+
+Instructions for Uploading to DC Superior Court's Web Voucher System
+### 1. Go to the Court's [Web Voucher System](https://www.dccourts.gov/wvs/) (WVS). 
+### 2. Login, and click on the 'UploadBilling' tab located in the top section of the main WVS page, (next to the Help tab).
+![Inkeduploadbilling](https://user-images.githubusercontent.com/8951900/190485725-dea73c93-a847-483b-8679-f2d70679b221.jpg)
+
+### 3. Click on Upload Billing Button
+![image](https://user-images.githubusercontent.com/8951900/190486744-29446f97-3048-4098-801a-d368d1ef5ca7.png)
+
+### 4. Select the .txt file you downloaded.
+
+### 5. Click the insert icon!
+![image](https://user-images.githubusercontent.com/8951900/190487741-7f59ee4c-06ba-4bf6-a6fb-d1046b20d86a.png)
+
+
+## WARNINGS:
+### USE CORRECT UPLOAD SYSTEM
+Do not use the upload button on the bottom of the manual voucher entry timesheet page. The upload system used by that button does not properly handle files. It is not the actual upload system, but a shallow utility for staging entries. If you use it, it will cause problems.
+
+### Waiting Time Comments
+The Court's implementation of the waiting time comments requirement is inconsistent, at best. Uploading your time via the "UploadBilling" tab bypasses checks for waiting time comments. As a result, if you use this system, you can skip wait time comments all together, if you want.
+
+### Pre-existing Time Entries
+When uploading time entries, the WVS will erase pre-existing time if you upload a new time entry occurring on the same date.  For example, if you have a pre-existing time entry for January 1, 2022, and upload a voucher.txt file with a January 1, 2022 time entry, the incoming entry will replace the pre-existing entry.
+
+Pre-existing time entries that do not occur on the same date as an incoming time entry should remain unaltered.
+
+
+### Date Errors
+
+*Known Issue: The Court appears to have improperly handled some date calculations. As a result, the Court's Web Voucher System does not properly calculate the 120 day time limit, and will require 120 day letters for vouchers not actually past the limit. I suspect the Court failed to account for timezone differences between the server and javascript client.
+
