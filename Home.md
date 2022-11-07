@@ -3,6 +3,8 @@
 The Mybot.Courtrobot.com is a case management app designed for attorneys. The system is designed to assist individual attorneys in managing their cases.
 
 # Getting Started
+
+
 ## Create An Account
 To sign up for the CourtRobot system, go to the sign up page: [Sign Up Page](https://www.courtrobot.com/signup)
 
@@ -26,6 +28,8 @@ Once you have created a new client, you can add a Matter for that Client.
 
 ### 3. Add Time Entries
 Now that you have created a Matter, you can add time entries to the Running Log of Activities.
+
+
 
 # Opt-In Behaviour
 The system tries to be user-friendly by allowing users to opt-in to features and behaviors without forcing the user to do so. This generally means that when creating new Clients and Matters you can enter as little or as much information as you want. However, by adding more information, you will opt-in to helpful features and benefits.
