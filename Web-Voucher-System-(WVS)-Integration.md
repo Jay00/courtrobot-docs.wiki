@@ -26,7 +26,7 @@ Billing snippets are small, frequently used billing descriptions. Clicking on a 
 ![image](https://user-images.githubusercontent.com/8951900/200195448-82f23c28-83ca-414a-bccf-70fc748d5b15.png)
 >**INFO:** Billing snippets append themselves to the end of the string. Autobill descriptions replace the current string.
 
->**TIP:** The up and down arrow keys increment and decrement the hours by 0.1.
+>**TIP:** The up and down arrow keys increment and decrement the hours by 0.1.  
 >**TIP:** Ctrl + S will save and close the voucher entry you have open.
 
 ## Voucher Review Page
