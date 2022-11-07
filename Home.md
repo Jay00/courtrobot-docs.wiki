@@ -2,22 +2,20 @@
 
 The Mybot.Courtrobot.com is a case management app designed for attorneys. The system is designed to assist individual attorneys in managing their cases.
 
-## Sign Up
+## Create An Account
 To sign up for the CourtRobot system, go to the sign up page: [Sign Up Page](https://www.courtrobot.com/signup)
 
-**Request Access**
-
+**Request Access**  
 Only invited users may sign up. All current users of the Court Calendar Robot are invited. If you would like to request access to the system, please email jason@clarkdefense.com.
 
 ## Logging In
 To log into your account, go to the app: [MyBot.CourtRobot](https://mybot.courtrobot.com/)
 
-# Getting Started
 **Overview**  
 It may help to understand the system schema. The primary objects are **Clients**. Each **Client** can have multiple **Matters**. **Matters** are individual cases. A **Matter** must always belong to a **Client**. A **Matter** can only belong to one **Client**, but one **Client** may have multiple **Matters**. 
 
 Most other objects like, Calendar Events, Task Items, and Time Entries will belong to a single Matter.
-### First Steps
+## First Steps
 ### 1. Create Your First Client
 To get started using the system, first create a new Client.
 
