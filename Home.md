@@ -4,20 +4,18 @@ The Mybot.Courtrobot.com is a case management app designed for attorneys. The sy
 
 # Getting Started
 
-
-## Create An Account
-To sign up for the CourtRobot system, go to the sign up page: [Sign Up Page](https://www.courtrobot.com/signup)
+### Create An Account
+To sign up for the CourtRobot system, go to the signup page: [Sign Up Page](https://www.courtrobot.com/signup)
 
 **Request Access**  
 Only invited users may sign up. All current users of the Court Calendar Robot are invited. If you would like to request access to the system, please email jason@clarkdefense.com.
 
-## Logging In
+### Logging In
 To log into your account, go to the app: [MyBot.CourtRobot](https://mybot.courtrobot.com/)
-## First Steps
-**Overview**  
-It may help to understand the system schema. The primary objects are **Clients**. Each **Client** can have multiple **Matters**. **Matters** are individual cases. A **Matter** must always belong to a **Client**. A **Matter** can only belong to one **Client**, but one **Client** may have multiple **Matters**. 
 
-Most other objects like, Calendar Events, Task Items, and Time Entries will belong to a single Matter.
+## First Steps
+**Schema Overview**  
+It may help to understand the system schema. The primary objects are **Clients**. Each **Client** can have multiple **Matters**. **Matters** are individual cases. A **Matter** must always belong to a **Client**. A **Matter** can only belong to one **Client**, but one **Client** may have multiple **Matters**. Most other objects like, Calendar Events, Task Items, and Time Entries will belong to a single Matter.
 
 ### 1. Create Your First Client
 To get started using the system, first create a new Client.
@@ -49,6 +47,8 @@ If you generate a jail entry form, and you have set your client's DCDC number, i
 **Bugs**  
 If you run into a problem or error, please create a new issue in this repository and label it “bug.”
 
+**Enhancements**  
 If you want to request a small enhancement or minor change in behavior, please open a new issue and label it an “enhancement.”
 
+**Feature Requests**  
 If you wish to request a whole new feature, system, or integration, please open a new issue and label it a “feature request.”
