@@ -5,8 +5,9 @@ The system works like this:
 1. Recieve Alert: The system will receive an alert when the court posts its schedule for the next day. 
 1. Check for Hearings: The system will check to see if you are listed as counsel of record for any hearings in the posted schedule. The system compares the name you have entered in the Court Calendar Robot Settings page. [https://mybot.courtrobot.com/settings/ccr](https://mybot.courtrobot.com/settings/ccr)
 1. Check for Case Number: If you are listed as counsel of record, the system will check to see if you have created a matter in CourtRobot with a matching case number. 
-> **IMPORTANT:** The case number in CourtRobot _must exactly match the case number_ on the docket. If the numbers do not match, no time entry will be created.
 4. If the system finds a match, it will create a time entry for the scheduled hearing on the scheduled date.
+
+> **IMPORTANT:** The case number in CourtRobot _must exactly match the case number_ on the docket. If the numbers do not match, no time entry will be created.
 
 **Format:**
 
