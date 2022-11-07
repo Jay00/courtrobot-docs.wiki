@@ -46,7 +46,8 @@ If you generate a jail entry form, and you have set your client's DCDC number, i
 1. Sentencing Guideline Range: To see your client's sentencing guideline range, enter the information from the charging document in the Charges section of the Matter.
 
 # Errors, Bugs, and Enhancements
-If you run into a problem or error, please creat a new issue in this repository and label it “bug.”
+**Bugs**  
+If you run into a problem or error, please create a new issue in this repository and label it “bug.”
 
 If you want to request a small enhancement or minor change in behavior, please open a new issue and label it an “enhancement.”
 
