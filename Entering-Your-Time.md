@@ -8,7 +8,7 @@ If the case is a CJA Matter in DC Superior or DCCA, users will see a Voucher Ent
 
 Users have the option of entering a private note and a separate billing note. This allows users to keep detailed and privileged information in the private notes and create a separate billing description note which is safe to be uploaded and shared with the Web Voucher System.
 
-> **IMPORTANT**: Never include confidential and privileged client information in your CJA billing descriptions. You are not exempt from your ethical obligations to the client just because you must submit the bill to a judge for approval. Never include the content of communications with clients in your billing descriptions. Never include information that may cast the client in a bad light. Never say, "Waited an hour for client to arrive." That implies client was late and the judge could think client is not taking the case seriously. It should just be "Waited for case to be called," or just "waited."
+> **IMPORTANT**: Never include confidential and privileged client information in your CJA billing descriptions. You are not exempt from your ethical obligations to the client just because you must submit the bill to a judge for approval. Never include the content of communications with clients in your billing descriptions. Never include information that may cast the client in a bad light. 
 
 ### Copy Notes
 The COPY NOTES button will simply copy your private note entry into the voucher entry field.
