@@ -66,10 +66,7 @@ Multiple entries on the same day are permitted in the CourtRobot system. The ent
 
 > For example:
 
-> `January 1, 2022 'Phone call' 0.1 Communication`
-
-> And
-
+> `January 1, 2022 'Phone call' 0.1 Communication`  
 > `January 1, 2022 'Review discovery' 0.5 Investigation`
 
 > Becomes:
@@ -98,9 +95,9 @@ After downloading the .txt file, you can upload it to the DC Superior Court's We
 Do not use the upload button on the bottom of the manual voucher entry timesheet page. The upload system used by that button does not properly handle files. It is not the actual upload system, but a shallow utility for staging entries. If you use it, it will cause problems.
 
 ### POSSIBLE DATA LOSS: Pre-existing Time Entries
-When uploading time entries, the WVS will erase pre-existing time if you upload a new time entry with the same voucher number occurring on the same date.  For example, if you have a pre-existing time entry for January 1, 2022, and upload a voucher.txt file with a January 1, 2022 time entry for the same voucher number, the incoming entry will replace the pre-existing entry.
+When uploading time entries, the WVS will erase pre-existing time if you upload a new time entry with the same voucher number occurring on the same date.  For example, if you have a pre-existing time entry for January 1, 2022, and upload a voucher.txt file with a January 1, 2022 time entry for the same voucher number, the incoming entry will replace the pre-existing entry. Pre-existing time entries that do not occur on the same date as an incoming time entry should remain unaltered.
 
-Pre-existing time entries that do not occur on the same date as an incoming time entry should remain unaltered.
+>**TIP:** Just upload your voucher right before you submit it for the judge's approval. There is no point in uploading your time entries until you are submitting it for billing purposes.
 
 
 
