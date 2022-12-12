@@ -87,8 +87,8 @@ After downloading the .txt file, you can upload it to the DC Superior Court's We
 
 4. Select the .txt file you downloaded.
 
-5. Click the insert icon!
-> ![image](https://user-images.githubusercontent.com/8951900/190487741-7f59ee4c-06ba-4bf6-a6fb-d1046b20d86a.png)
+5. Click the start button!
+> ![image](https://user-images.githubusercontent.com/8951900/207071192-4668dfff-bcfa-4c5e-bd83-f877c963ed6a.png)
 
 
 ## WARNINGS:
