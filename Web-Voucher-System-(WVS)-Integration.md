@@ -39,7 +39,8 @@ TO DO
 TO DO
 
 ### Day's Sum
-TO DO
+The "Day's Sum" is the total amount of time billed to the specified date across ALL of your vouchers, not just this voucher. The CourtRobot will caution you if you attempt to bill more than 12 hours to a single date. If you attempt to bill more than 20 hours to a single date the CourtRobot will strongly warn you. 
+>**CAUTION:** The CourtRobot can only account for the time you enter in this system. If you change your time entries in the Court's Web Voucher System, the CourtRobot will not account for that change.
 
 # Download the .TXT File
 Once you have finished billing a case and are ready to submit your voucher, the system will generate a .txt file compatible with the DC Superior Court's Web Voucher system. This will allow you to use the court's upload system, to upload the .txt file containing your billing entries.
