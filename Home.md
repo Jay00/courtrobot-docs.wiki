@@ -13,6 +13,11 @@ Only invited users may sign up. All current users of the Court Calendar Robot ar
 ### Logging In
 To log into your account, go to the app: [MyBot.CourtRobot](https://mybot.courtrobot.com/)
 
+### Video Tutorials
+Video tutorials are available at the 
+[CourtRobot.com YouTube channel.](https://www.youtube.com/channel/UCRy-Eah0ME9IHk94XC1HU3Q)
+
+
 ## First Steps
 **Schema Overview**  
 It may help to understand the system schema. The primary objects are **Clients**. Each **Client** can have multiple **Matters**. **Matters** are individual cases. A **Matter** must always belong to a **Client**. A **Matter** can only belong to one **Client**, but one **Client** may have multiple **Matters**. Most other objects like, Calendar Events, Task Items, and Time Entries will belong to a single Matter.
