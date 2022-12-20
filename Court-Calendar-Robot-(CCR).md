@@ -11,7 +11,8 @@ To set up your daily email alert:
 1. Turn on "Send Emails"
 1. Enter the email address you want the emails to be sent to
 
-### Video Tutorial
+# Video Tutorial
+You can watch a video tutorial here:  
 [Video Tutorial: Sign up and use the Court Calendar Robot](https://www.youtube.com/watch?v=nX1DYpLwigs)
 
 
