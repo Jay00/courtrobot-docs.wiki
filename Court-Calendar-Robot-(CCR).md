@@ -11,6 +11,9 @@ To set up your daily email alert:
 1. Turn on "Send Emails"
 1. Enter the email address you want the emails to be sent to
 
+### Video Tutorial
+[Video Tutorial: Sign up and use the Court Calendar Robot](https://www.youtube.com/watch?v=nX1DYpLwigs)
+
 
 # The CCR Dashboard Panel
 The CCR Panel on your dashboard includes all the information for the day's hearings. Next to each hearing for the day is a WebEx button. Clicking this button will automatically log you into the Courtroom for that hearing. You can also click on the courtroom number or judge to see the schedule for that particular courtroom or judge.
