@@ -7,8 +7,7 @@ The Mybot.Courtrobot.com is a case management app designed for attorneys. The sy
 ### Create An Account
 To sign up for the CourtRobot system, go to the signup page: [Sign Up Page](https://www.courtrobot.com/signup)
 
-**Request Access**  
-Only invited users may sign up. All current users of the Court Calendar Robot are invited. If you would like to request access to the system, please email jason@clarkdefense.com.
+> **REQUESTING ACCESS**: Only invited users may sign up. If you would like to request an invite, please email jason@clarkdefense.com.
 
 ### Logging In
 To log into your account, go to the app: [MyBot.CourtRobot](https://mybot.courtrobot.com/)
