@@ -15,6 +15,9 @@ The system works like this:
 
 > **IMPORTANT:** The case number in CourtRobot _must exactly match the case number_ on the docket. If the numbers do not match, no time entry will be created.
 
+**Limitation:**
+The system will only check for a calendar hearing at the time the court posts the calendar for the following day. The system will not look back to add court hearings retroactively. Thus, to use this feature, you must have already created the case in Courtrobot.
+
 **Format:**
 
 _Private Note:_
