@@ -7,6 +7,12 @@ The system works like this:
 1. Check for Case Number: If you are listed as counsel of record, the system will check to see if you have created a matter in CourtRobot with a matching case number. 
 4. If the system finds a match, it will create a time entry for the scheduled hearing on the scheduled date.
 
+> **REQUIREMENTS:** 
+1. You must enter the correct case number
+2. You must be listed as counsel on the court's docket
+3. You must enter your name as it appears on the court's docket
+ 
+
 > **IMPORTANT:** The case number in CourtRobot _must exactly match the case number_ on the docket. If the numbers do not match, no time entry will be created.
 
 **Format:**
