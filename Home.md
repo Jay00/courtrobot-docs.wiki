@@ -5,7 +5,7 @@ The Mybot.Courtrobot.com is a case management app designed for attorneys. The sy
 # Getting Started
 
 ### Create An Account
-To sign up for the CourtRobot system, go to the signup page: [Sign Up Page](https://www.mybot.courtrobot.com/signup)
+To sign up for the CourtRobot system, go to the signup page: [Sign Up Page](https://mybot.courtrobot.com/signup)
 
 > **REQUESTING ACCESS**: You may request access by emailing jason@clarkdefense.com. Access to the system will be liberally granted to members of SCTLA or any attorney who is a member of a DC Superior Court panel. Basically, any attorney who must bill through the Web Voucher System for Superior Court and Court of Appeals may request access. (CJA, Juvenile, DCCA, CCAN, Guardianship, etc.). When requesting access, please state which panel(s) you are a member of.
 
