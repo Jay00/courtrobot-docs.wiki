@@ -100,6 +100,14 @@ When uploading time entries, the WVS will erase pre-existing time if you upload 
 
 >**TIP:** Just upload your voucher right before you submit it for the judge's approval. There is no point in uploading your time entries until you are submitting it for billing purposes.
 
+### Upload Errors: "Validation Error, Invalid Date of Service"
 
+If you recieve the "Validation Error, Invalid Date of Servicef" erorr, first, make sure the voucher start and end dates match what appears in the court’s system.
+
+If that doesn’t resolve the issue, there is a known glitch in the court’s system that sometimes rejects time entries on the date of appointment.
+
+To work around this, remove any service entries from the appointment date before uploading. Specifically, delete the lines for the appointment date in the .txt file and try uploading again. Once the upload is accepted, you can manually add the service entry through the court’s interface.
+
+Although you are permitted to bill for time on the appointment date, the upload system occasionally rejects those entries. I have reported this bug to the WVS people, but it has not yet been fixed.
 
 
